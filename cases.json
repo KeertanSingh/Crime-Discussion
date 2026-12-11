@@ -1,0 +1,419 @@
+{
+ "updated": "",
+ "cases": [
+  {
+   "name": "Maddie Clifton",
+   "year": "1998",
+   "category": "Homicide",
+   "place": "Jacksonville, Florida",
+   "summary": "8-year-old Maddie vanished while riding her bike. Neighbor Josh Phillips, 14, helped search for her while her body was hidden under his waterbed. It was found 8 days later.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Tyler Hadley",
+   "year": "2011",
+   "category": "Homicide",
+   "place": "Port St. Lucie, Florida",
+   "summary": "A 17-year-old killed his parents with a hammer, then threw a house party for dozens of teens while their bodies lay in the bedroom.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Susan Powell",
+   "year": "2009",
+   "category": "Family",
+   "place": "West Valley City, Utah",
+   "summary": "Susan vanished in winter and was never found. Her husband Josh later killed their sons Charlie and Braden, and himself, in a house fire.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Ricardo Lopez",
+   "year": "1996",
+   "category": "Psychological",
+   "place": "Hollywood, California",
+   "summary": "An obsessed fan filmed himself building an acid bomb to mail to singer Björk, then took his own life. The package was intercepted.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Chris Watts",
+   "year": "2018",
+   "category": "Family",
+   "place": "Frederick, Colorado",
+   "summary": "He begged on TV for his pregnant wife and two daughters to return, while having killed them. He had been hiding an affair.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Laci Peterson",
+   "year": "2002",
+   "category": "Betrayal",
+   "place": "Modesto, California",
+   "summary": "Eight months pregnant, Laci vanished on Christmas Eve. Her body washed ashore in San Francisco Bay; husband Scott, who had a lover, was convicted.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Ted Bundy",
+   "year": "1974–78",
+   "category": "Serial Killer",
+   "place": "Washington, Utah, Colorado, Florida",
+   "summary": "A charming law student who lured young women with a fake injury. He confessed to 30 murders and escaped custody twice before his 1989 execution.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Jeffrey Dahmer",
+   "year": "1978–91",
+   "category": "Serial Killer",
+   "place": "Milwaukee, Wisconsin",
+   "summary": "Killed 17 men and boys. A victim escaped in handcuffs and flagged down police, ending the spree. Dahmer was killed in prison in 1994.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "BTK Killer (Dennis Rader)",
+   "year": "1974–91",
+   "category": "Serial Killer",
+   "place": "Wichita, Kansas",
+   "summary": "A church council president who killed 10 people and mailed taunting letters to police. A floppy disk he sent led to his 2005 arrest.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Golden State Killer",
+   "year": "1974–86",
+   "category": "Serial Killer",
+   "place": "California",
+   "summary": "Ex-cop Joseph DeAngelo committed 13 murders and 50+ rapes. The case went cold for decades until genetic genealogy caught him in 2018.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "John Wayne Gacy",
+   "year": "1972–78",
+   "category": "Serial Killer",
+   "place": "Chicago, Illinois",
+   "summary": "A respected contractor who performed as Pogo the Clown. Police found 26 of his 33 victims buried under his house.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Aileen Wuornos",
+   "year": "1989–90",
+   "category": "Serial Killer",
+   "place": "Florida",
+   "summary": "She shot seven men along highways and claimed self-defense. Her story was told in the film Monster. She was executed in 2002.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Gary Ridgway",
+   "year": "1982–2001",
+   "category": "Serial Killer",
+   "place": "Washington",
+   "summary": "The Green River Killer targeted vulnerable women. DNA caught him after nearly 20 years, and he confessed to 49 murders.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Edmund Kemper",
+   "year": "1964–73",
+   "category": "Serial Killer",
+   "place": "Santa Cruz, California",
+   "summary": "At 15 he killed his grandparents. Years later he killed six students and then his mother, before calling police to confess.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Dennis Nilsen",
+   "year": "1978–83",
+   "category": "Serial Killer",
+   "place": "London, England",
+   "summary": "Killed at least 12 young men. He was caught when a plumber found human remains blocking his building’s drain.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Harold Shipman",
+   "year": "1975–98",
+   "category": "Serial Killer",
+   "place": "Hyde, England",
+   "summary": "A trusted family doctor who killed an estimated 215 or more patients, mostly elderly women, with lethal drug doses.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Moors Murders",
+   "year": "1963–65",
+   "category": "Serial Killer",
+   "place": "Manchester, England",
+   "summary": "Ian Brady and Myra Hindley abducted and killed five children. Their victims were buried on Saddleworth Moor.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Rodney Alcala",
+   "year": "1971–79",
+   "category": "Serial Killer",
+   "place": "California",
+   "summary": "The “Dating Game Killer” appeared on the TV show in 1978, in the middle of his killing spree. DNA later tied him to many murders.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Robert Pickton",
+   "year": "1990s–2002",
+   "category": "Serial Killer",
+   "place": "Vancouver, Canada",
+   "summary": "A pig farmer linked to the disappearance of dozens of women from the Downtown Eastside. He was convicted of six murders.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Zodiac Killer",
+   "year": "1968–69",
+   "category": "Unsolved",
+   "place": "Northern California",
+   "summary": "He shot couples and mailed coded ciphers to newspapers. Five victims are confirmed, and the killer was never officially identified.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Black Dahlia (Elizabeth Short)",
+   "year": "1947",
+   "category": "Unsolved",
+   "place": "Los Angeles, California",
+   "summary": "Aspiring actress Elizabeth Short was found severed in two in a vacant lot. Hundreds of suspects, no conviction.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "JonBenét Ramsey",
+   "year": "1996",
+   "category": "Unsolved",
+   "place": "Boulder, Colorado",
+   "summary": "The 6-year-old pageant girl was found dead in her family’s basement hours after a ransom note appeared. Still unsolved.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Elisa Lam",
+   "year": "2013",
+   "category": "Unsolved",
+   "place": "Los Angeles, California",
+   "summary": "A tourist vanished, and weeks later guests complained of the water at the Cecil Hotel. Her body was in the rooftop tank.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Natalee Holloway",
+   "year": "2005",
+   "category": "Unsolved",
+   "place": "Aruba",
+   "summary": "A teen on a graduation trip vanished after leaving a bar with Joran van der Sloot. Her body has never been found.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Gabby Petito",
+   "year": "2021",
+   "category": "Homicide",
+   "place": "Utah and Wyoming",
+   "summary": "A vlogger on a van trip vanished and was found dead in Wyoming. Her fiancé Brian Laundrie fled and was later found dead.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Michael Peterson",
+   "year": "2001",
+   "category": "Homicide",
+   "place": "Durham, North Carolina",
+   "summary": "He called 911 after finding his wife Kathleen at the foot of the stairs, covered in blood. Prosecutors said she was beaten.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Amanda Knox / Meredith Kercher",
+   "year": "2007",
+   "category": "Homicide",
+   "place": "Perugia, Italy",
+   "summary": "British student Meredith Kercher was killed in her flat. Knox was convicted, then acquitted; Rudy Guede was convicted.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Casey Anthony",
+   "year": "2008",
+   "category": "Homicide",
+   "place": "Orlando, Florida",
+   "summary": "Two-year-old Caylee was reported missing 31 days late. Her mother Casey was acquitted of murder in a headline-making trial.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Menendez Brothers",
+   "year": "1989",
+   "category": "Family",
+   "place": "Beverly Hills, California",
+   "summary": "Lyle and Erik shot their parents with shotguns. They said it followed years of abuse; prosecutors said it was greed.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Susan Smith",
+   "year": "1994",
+   "category": "Family",
+   "place": "Union, South Carolina",
+   "summary": "She claimed a stranger took her two sons in a carjacking. Nine days later she admitted she rolled the car into a lake.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Andrea Yates",
+   "year": "2001",
+   "category": "Family",
+   "place": "Houston, Texas",
+   "summary": "Suffering severe postpartum psychosis, she drowned her five children. She was later found not guilty by reason of insanity.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Diane Downs",
+   "year": "1983",
+   "category": "Family",
+   "place": "Springfield, Oregon",
+   "summary": "She shot her three children and claimed a stranger did it. One daughter survived and testified against her.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Jeremy Bamber",
+   "year": "1985",
+   "category": "Family",
+   "place": "Essex, England",
+   "summary": "Five family members were shot at a farmhouse. It was first blamed on his sister, but Bamber was convicted.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Lizzie Borden",
+   "year": "1892",
+   "category": "Family",
+   "place": "Fall River, Massachusetts",
+   "summary": "Her father and stepmother were axed to death. She was acquitted, and the case became a legend.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Lori Vallow & Chad Daybell",
+   "year": "2019",
+   "category": "Family",
+   "place": "Rexburg, Idaho",
+   "summary": "Her children JJ and Tylee vanished. They were found buried on Daybell’s property; doomsday beliefs fueled the case.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Jeffrey MacDonald",
+   "year": "1970",
+   "category": "Family",
+   "place": "Fort Bragg, North Carolina",
+   "summary": "An army doctor’s pregnant wife and two daughters were killed. He blamed drugged-out intruders but was convicted in 1979.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Jodi Arias",
+   "year": "2008",
+   "category": "Betrayal",
+   "place": "Mesa, Arizona",
+   "summary": "She killed her ex Travis Alexander with a knife and a gun. She claimed self-defense, but jurors convicted her.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Pamela Smart",
+   "year": "1990",
+   "category": "Betrayal",
+   "place": "Derry, New Hampshire",
+   "summary": "A school staffer seduced a 15-year-old student and persuaded him to kill her husband. The case inspired a film.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Betty Broderick",
+   "year": "1989",
+   "category": "Betrayal",
+   "place": "San Diego, California",
+   "summary": "After a bitter divorce, she shot her ex-husband Dan and his new wife Linda in their bed.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Dan Markel",
+   "year": "2014",
+   "category": "Betrayal",
+   "place": "Tallahassee, Florida",
+   "summary": "A law professor was shot in his garage during a bitter divorce. Prosecutors said hitmen were hired; convictions followed.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Gypsy Rose Blanchard",
+   "year": "2015",
+   "category": "Betrayal",
+   "place": "Springfield, Missouri",
+   "summary": "After years of her mother faking her illnesses, Gypsy’s boyfriend killed her mother. Gypsy was released in 2023.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Michelle Carter",
+   "year": "2014",
+   "category": "Psychological",
+   "place": "Plainville, Massachusetts",
+   "summary": "She texted her boyfriend Conrad Roy to take his life, and was convicted of involuntary manslaughter.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Charles Manson",
+   "year": "1969",
+   "category": "Psychological",
+   "place": "Los Angeles, California",
+   "summary": "Manson’s cult followers killed Sharon Tate and others over two nights. He himself was convicted of conspiracy to murder.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Jonestown",
+   "year": "1978",
+   "category": "Psychological",
+   "place": "Guyana",
+   "summary": "Cult leader Jim Jones led more than 900 followers to a mass murder-suicide.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Slender Man Stabbing",
+   "year": "2014",
+   "category": "Psychological",
+   "place": "Waukesha, Wisconsin",
+   "summary": "Two 12-year-old girls stabbed a friend 19 times to please a fictional character. She survived.",
+   "trend": 0,
+   "source": ""
+  },
+  {
+   "name": "Mary Bell",
+   "year": "1968",
+   "category": "Psychological",
+   "place": "Newcastle, England",
+   "summary": "At age 10, she killed two small boys, aged 3 and 4, in a case that shocked Britain.",
+   "trend": 0,
+   "source": ""
+  }
+ ]
+}
