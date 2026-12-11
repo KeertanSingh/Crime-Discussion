@@ -1,6 +1,5 @@
-
 {
- "updated": "",
+ "updated": "2026-12-11",
  "cases": [
   {
    "name": "Maddie Clifton",
@@ -197,7 +196,7 @@
    "category": "Unsolved",
    "place": "Boulder, Colorado",
    "summary": "The 6-year-old pageant girl was found dead in her family’s basement hours after a ransom note appeared. Still unsolved.",
-   "trend": 0,
+   "trend": 100,
    "source": ""
   },
   {
@@ -415,6 +414,96 @@
    "summary": "At age 10, she killed two small boys, aged 3 and 4, in a case that shocked Britain.",
    "trend": 0,
    "source": ""
+  },
+  {
+   "name": "JonBenét Ramsey Murder",
+   "year": "Unknown",
+   "category": "Unsolved",
+   "place": "Unknown",
+   "summary": "JonBenét Ramsey was killed in an infamous case where her killer has never been found. Her parents John and Patsy Ramsey faced years of suspicion during the investigation, which her father stated financially and emotionally destroyed the family.",
+   "trend": 100,
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGdnVmVhNmEwaGs3ZEVpb1RhNU1ScWdQMEMxRFd5V21hOGd6dWFFNVZHRkFObUtDNnk3X04ySkwwcWIydkJ0UjRnSXlKS1A5bW9jRFVYZjF3LW5ZaVQ0U1RWd1k2bjhLUE0wb0dkbHNIZmhrdXJLS09fcktJMlVsRW1XdHF4bVdRRGI1MEdXWWdISk01QTFNRVd1cGpvV0xSMmNQaDctU3c?oc=5"
+  },
+  {
+   "name": "Kara Richards Murder",
+   "year": "Unknown",
+   "category": "Homicide",
+   "place": "Unknown",
+   "summary": "Gymnast Kara Richards was killed in an incident resulting in criminal proceedings. Chad Richards was convicted of first-degree homicide in connection with her death.",
+   "trend": 20,
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHE2QjlmNEJIbUVxb2F4UHpUS1ZybFlLTnFuUVVyeHd6bkNiNUpEdHdHOEI3blU5bWdqQy1SdHVSbWVQVDM4eWp2Y2ViX1A5NUFLdFlxS1BLYW9mTm1lUHNBX25EV2NrQTNFNHVMd1oyLVBxX25vWkw5TDNnTUt3bzhNeXN1dTA1T1NRMGtzRU80OU5tTVNiS3c0VTA4VDljaDd0cTdfaG1zUWJ1M21JX1piS0xPaHly?oc=5"
+  },
+  {
+   "name": "Todd Stermer Death",
+   "year": "Unknown",
+   "category": "Homicide",
+   "place": "Unknown",
+   "summary": "Todd Stermer died a fiery death after being burned alive and struck by a van. His death and the circumstances surrounding it are explored through accounts from Linda Stermer and their children.",
+   "trend": 40,
+   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUtVcDlJUE8xSi1mNnNxMUVicFVoTHo2ZVVjRlBuZ0trVGhWand0ZG9hQjYtYi0tRVEyaTdPU3REalJlbTZIQ0VodWtNR21IbEozN2UzQjBmVkcwX3c3REtMNXBjTTBuc29oYUpnNnl4cFdtenBOUDhMb3d3clg5MURPY2s3UlUzaTNVU0EwTjI4dmJTQXdlSThYN0hqb0FUQ2hwbXNYWGYtVm4xS1AyandHR05PdmdzVWVmSGozM2p0WTlGQmQ3QUVnei1XN0V6elBfVtIB2gFBVV95cUxOeU5hQ2NfRWtMdEhyNUtCSW9JLTJxbzR4OVdwZ2FjQjlMMjFGQzZKY0Rza3UzQ2hFeC1haUdsVlBEc2w5YWxYV3RFR2xPdkRIbVdwMWM0c1hibWYzU3JleXJsMGNTQzF3VWU1azJnWW5VRG0tSFdBNC1HLVdhWm9NMXViRnBzX0FhN0lucHY4WUN0RFlzaTBsSzlrdm9ieE5QLUpzQm1sellKaTRFVmVDMlk0Y0NrNlp2YjdHOVVSc2Vmazh1ZUhvVmwzUGNNalRyNEIwampaUGswUQ?oc=5"
+  },
+  {
+   "name": "Ohio House Fire Homicides",
+   "year": "Unknown",
+   "category": "Family",
+   "place": "Ohio",
+   "summary": "An Ohio father allegedly killed his fiancée and five children in a house fire. He subsequently spent GoFundMe donations on luxury vehicles and a $4,000 dog.",
+   "trend": 20,
+   "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZEZaUjR2VXM0aUV4enN6MkVQMWRJUy1Fb0wwM2JrbkVXRG9LRXJZYW5QNHN1LW1hSVFWcWxhYTY1UDBybXVuSjlsWkREQ29ld2RsY3lod2laZkVUUGFBMTZtemRScm0zX3pXT0dxcDdWb1BBaExvT2ZHT2pQejNHWVY0YnpOOG5tdVFMTzY3cWloYXNxajFSUF9NdzdpdVNkckRMdjlZUG1Jd1lhdTdueTJ6OHNSUXh0elYxRnJ4azVuM2JsZ0dUMTFic1lac0lqM085X2FVU3F1b0lXN2c3cVdoc1NVUQ?oc=5"
+  },
+  {
+   "name": "Hamish McLaren Fraud",
+   "year": "Unknown",
+   "category": "Betrayal",
+   "place": "Unknown",
+   "summary": "Hamish McLaren stole millions of dollars by adopting false identities. His fraudulent actions and persona have become the subject of a true-crime drama series.",
+   "trend": 60,
+   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aWVg4aFdDVW41cVpxdXRpWENaRExjenZQWXVsYnhVMjduMTRQLTZ2VFp3YmtBV2xyWERWdkY1R3Vock1kUGV0VXc1amZSWWZKRGNwM1piZVRXSnphMjRhbGdhdVQyQnBmVUR0Mkg1cGZPeHBZSUpBMTYyRQ?oc=5"
+  },
+  {
+   "name": "Killing of UnitedHealthcare CEO",
+   "year": "Unknown",
+   "category": "Homicide",
+   "place": "Unknown",
+   "summary": "The Chief Executive Officer of UnitedHealthcare was killed. Luigi Mangione faces a state murder trial scheduled for next year in connection with the executive's death.",
+   "trend": 20,
+   "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41enF4RzFEUkI4V25hTGhZaUhjRjJRVHlnU0FNbnNCNThVblQwcEFTV0ZBaHNzQW51eUc2Zi1oa0F1WFdhTnE0QW5lWWVTVjA3LWVFXzJiODVJQzg3ejBQbFluS1lfVmU1T04ySC1kbGRfWS03eHVv?oc=5"
+  },
+  {
+   "name": "Urvashi Prajapati Death",
+   "year": "Unknown",
+   "category": "Homicide",
+   "place": "London",
+   "summary": "Influencer Urvashi Prajapati was discovered deceased in a shallow grave located within a park in London.",
+   "trend": 20,
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjhLR2t0TGR4TGZFM1NPYUhvQ2wzcVhuSEpTaUZmR1lmaWFadS1zdEFIbU5OMTlOVkxmdmJrMFdqeEp0dER3UDl6amY3Z1UwZUVPVUhYOVdseFdPdUtPa2xPV2cteUpwSGVjYXRkdE4ycUNpQzhQM2M5a3owaHlGbjRQMlRacmVaN1FUNHpyQ2tSR3BmNHBFR1NPZDNDanlmXzhBdXNhZUY?oc=5"
+  },
+  {
+   "name": "Disappearance of Linda Beall",
+   "year": "Unknown",
+   "category": "Unsolved",
+   "place": "Arkansas",
+   "summary": "Socialite Linda Beall went missing following an appearance at a holiday gala. She vanished while wearing an evening gown and high heels.",
+   "trend": 20,
+   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNF9pTUJKa1gtbmpqLXA1RU9weUNyN0UxbUxIamc2VGVIWE1UT1BNUHl4TE9DZ0pvclh5ZEhqOFNxMGJ5RmdnUWdXMVpiMUozdGZfOXNVQWZfSVU5WE9KaWRxUy1ZNjltTWFoWThmamJrU255SjllMHBndzhoUEV4bDBfVDl2YzBaM1F0LXJ2ZXJsU19OY1F4aFJwdDA2eHBOVFRORjVNcGNXQQ?oc=5"
+  },
+  {
+   "name": "Illinois Child Suffocation and Explosion",
+   "year": "Unknown",
+   "category": "Family",
+   "place": "Illinois",
+   "summary": "An Illinois mother allegedly suffocated her seven-year-old son with a plastic bag. She is further accused of causing the house to blow up following the incident.",
+   "trend": 20,
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hoTFBtVzNTSFByQ2tlRnBndVFoNzdoQjd4ZHBFeGtFWUJ4N0d3Qlh1Y0Q1VUFCNGtSTGVLQmlFOWhDeXdUZzRjWFJXajY1T09OdkVHRTBZQWFFR2MteVFOOEpIMlIyb0tlZkYwQ1JWZDNseUF6Y2NPVkJSX1BqTFNJWWVKdHJObENjT1FRbTItYU5Pb0hHT1FHd3lneGFIVFVMYXV3ZmpfcnJNQjR4dnd6cjN5OWpUNWhZZEZxaw?oc=5"
+  },
+  {
+   "name": "Illinois Fish Tank Dispute Homicide",
+   "year": "Unknown",
+   "category": "Family",
+   "place": "Illinois",
+   "summary": "An Illinois man allegedly beat his mother to death during a dispute involving cleaning a fish tank. Following the altercation, he walked to a police station to report the crime.",
+   "trend": 20,
+   "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc0xQY0luT05rRm14LWZYOVZnSktzS01oMk9Jc2dXS284d0pCUnhDT2JFSHlaRURJeUQtQlZZSXZObVktUm1mdEJlV2FuSkxEd3l3OVlXMzhRak9zY2RZTzJObUJyWGt0X3ZxVlE5cVpleE1fSExLY2YyVUQxYnYwX2xrczQ3SHp6WHZwUnNKOTFaaXdSX0dCY2RYb2dpWUNaamNKOURMa1JSbVFZUVZOWHlWTE9nSHdsTWdkZlRWZmxqYV9iYWFuX043Z0UyOFJURTl0VW9pU3JvRmc5elNNQ08yUV9DS0k?oc=5"
   }
  ]
 }
