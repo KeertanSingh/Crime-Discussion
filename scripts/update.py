@@ -29,13 +29,29 @@ def news():
     return out[:80]
 
 
+def pick_models():
+    r = json.loads(fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=100", None, {"x-goog-api-key": KEY}))
+    ok = [m["name"].split("/")[-1] for m in r.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
+    print("Available models:", ok)
+    bad = ("lite", "preview", "exp", "image", "tts", "embedding", "live")
+    flash = [n for n in ok if "flash" in n and not any(b in n for b in bad)]
+    return sorted(flash, reverse=True)[:3] or ok[:3]
+
+
 def gemini(prompt):
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"responseMimeType": "application/json"}}).encode()
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    r = json.loads(fetch(url, body, {"Content-Type": "application/json", "x-goog-api-key": KEY}))
-    return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
-
+    for model in pick_models():
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            r = json.loads(fetch(url, body, {"Content-Type": "application/json", "x-goog-api-key": KEY}))
+            print("Using model:", model)
+            return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+        except urllib.error.HTTPError as e:
+            print("Gemini error", model, e.code, e.read().decode()[:400])
+        except Exception as e:
+            print("Gemini failed", model, repr(e))
+    raise SystemExit("All Gemini models failed")
 
 def trends(names):
     try:
