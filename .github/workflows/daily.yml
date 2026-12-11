@@ -1,0 +1,26 @@
+name: Daily case update
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytrends
+      - run: python scripts/update.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: peter-evans/create-pull-request@v6
+        with:
+          branch: daily-update
+          title: "Daily case update"
+          commit-message: "Daily case update"
+          body: "AI-generated additions. Check each new case and its source link before merging."
