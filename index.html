@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Case Files: True Crime Archive</title>
+<meta name="claude:search" content="A true crime case archive with glassmorphism cards. Browse and search real cases by category: serial killers, homicide, family, betrayal, psychological and unsolved. Dark noir look with typewriter and pencil fonts.">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Rock+Salt&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--ink:#f1e9dc;--mut:#b9ad9c;--red:#d63a3a;--glass:rgba(255,255,255,.07);--edge:rgba(255,255,255,.18)}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:#0b0a0c;color:var(--ink);font-family:'Special Elite','Courier New',monospace;position:relative;overflow-x:hidden}
+.blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.55;z-index:0}
+.b1{width:420px;height:420px;background:#8a1c1c;top:-100px;left:-100px}
+.b2{width:380px;height:380px;background:#2b3a6b;bottom:-120px;right:-80px}
+.b3{width:300px;height:300px;background:#5a2a52;top:45%;left:55%}
+.grid-bg,.grid-glow{position:fixed;inset:0;z-index:0;pointer-events:none;background-size:64px 64px}
+.grid-bg{background-image:linear-gradient(to right,rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.07) 1px,transparent 1px)}
+.grid-glow{-webkit-mask-size:55% 55%;mask-size:55% 55%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-image:radial-gradient(circle closest-side,#000 0%,transparent 100%);mask-image:radial-gradient(circle closest-side,#000 0%,transparent 100%);animation:sweep 18s ease-in-out infinite}
+.g1{background-image:linear-gradient(to right,rgba(255,80,80,.85) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,80,80,.85) 1px,transparent 1px)}
+.g2{background-image:linear-gradient(to right,rgba(110,160,255,.85) 1px,transparent 1px),linear-gradient(to bottom,rgba(110,160,255,.85) 1px,transparent 1px);animation-duration:23s;animation-direction:reverse}
+@keyframes sweep{0%{-webkit-mask-position:0% 0%;mask-position:0% 0%}25%{-webkit-mask-position:100% 25%;mask-position:100% 25%}50%{-webkit-mask-position:30% 100%;mask-position:30% 100%}75%{-webkit-mask-position:90% 80%;mask-position:90% 80%}100%{-webkit-mask-position:0% 0%;mask-position:0% 0%}}
+@media (prefers-reduced-motion:reduce){.grid-glow{animation:none}}
+main{position:relative;z-index:1;max-width:1150px;margin:0 auto;padding:28px 18px 60px}
+h1{font-family:'Rock Salt','Special Elite',cursive;font-weight:400;font-size:clamp(2rem,6vw,3.6rem);margin:10px 0 4px;text-align:center;text-shadow:2px 2px 0 #000}
+.sub{text-align:center;color:var(--mut);margin:0 0 22px}
+.glass{background:var(--glass);border:1px solid var(--edge);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:18px;box-shadow:0 8px 32px rgba(0,0,0,.45)}
+.bar{padding:14px;display:flex;flex-direction:column;gap:12px;margin-bottom:22px}
+input{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--edge);background:rgba(0,0,0,.35);color:var(--ink);font:inherit;font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--edge);background:rgba(255,255,255,.05);color:var(--ink);font:inherit;cursor:pointer}
+.chip.on{background:var(--red);border-color:var(--red)}
+.count{color:var(--mut);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{padding:18px;display:flex;flex-direction:column;gap:8px;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card h2{font-family:'Rock Salt','Special Elite',cursive;font-weight:400;font-size:1.05rem;margin:0;line-height:1.4}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:.8rem}
+.tag{padding:3px 10px;border-radius:999px;background:rgba(214,58,58,.25);border:1px solid rgba(214,58,58,.5)}
+.yr{padding:3px 10px;border-radius:999px;border:1px solid var(--edge)}
+.loc{color:var(--mut);font-size:.85rem}
+.card p{margin:2px 0 0;line-height:1.5;font-size:.93rem}
+.hot{padding:3px 10px;border-radius:999px;background:rgba(255,160,40,.25);border:1px solid rgba(255,160,40,.6)}
+.src{color:var(--mut);font-size:.8rem}
+.none{text-align:center;color:var(--mut);padding:30px}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="grid-bg"></div><div class="grid-glow g1"></div><div class="grid-glow g2"></div>
+<main>
+<h1>Case Files</h1>
+<p class="sub">Real crimes. Real victims. Handle with respect. <span id="upd"></span></p>
+<div class="glass bar">
+<input id="q" type="search" placeholder="Search case, place, year…" aria-label="Search cases">
+<div class="chips" id="chips"></div>
+<div class="count" id="count"></div>
+</div>
+<div class="grid" id="grid"></div>
+</main>
+<script>
+const CATS={S:"Serial Killer",H:"Homicide",F:"Family",B:"Betrayal",P:"Psychological",U:"Unsolved"};
+const D=[
+["Maddie Clifton","1998","H","Jacksonville, Florida","8-year-old Maddie vanished while riding her bike. Neighbor Josh Phillips, 14, helped search for her while her body was hidden under his waterbed. It was found 8 days later."],
+["Tyler Hadley","2011","H","Port St. Lucie, Florida","A 17-year-old killed his parents with a hammer, then threw a house party for dozens of teens while their bodies lay in the bedroom."],
+["Susan Powell","2009","F","West Valley City, Utah","Susan vanished in winter and was never found. Her husband Josh later killed their sons Charlie and Braden, and himself, in a house fire."],
+["Ricardo Lopez","1996","P","Hollywood, California","An obsessed fan filmed himself building an acid bomb to mail to singer Björk, then took his own life. The package was intercepted."],
+["Chris Watts","2018","F","Frederick, Colorado","He begged on TV for his pregnant wife and two daughters to return, while having killed them. He had been hiding an affair."],
+["Laci Peterson","2002","B","Modesto, California","Eight months pregnant, Laci vanished on Christmas Eve. Her body washed ashore in San Francisco Bay; husband Scott, who had a lover, was convicted."],
+["Ted Bundy","1974–78","S","Washington, Utah, Colorado, Florida","A charming law student who lured young women with a fake injury. He confessed to 30 murders and escaped custody twice before his 1989 execution."],
+["Jeffrey Dahmer","1978–91","S","Milwaukee, Wisconsin","Killed 17 men and boys. A victim escaped in handcuffs and flagged down police, ending the spree. Dahmer was killed in prison in 1994."],
+["BTK Killer (Dennis Rader)","1974–91","S","Wichita, Kansas","A church council president who killed 10 people and mailed taunting letters to police. A floppy disk he sent led to his 2005 arrest."],
+["Golden State Killer","1974–86","S","California","Ex-cop Joseph DeAngelo committed 13 murders and 50+ rapes. The case went cold for decades until genetic genealogy caught him in 2018."],
+["John Wayne Gacy","1972–78","S","Chicago, Illinois","A respected contractor who performed as Pogo the Clown. Police found 26 of his 33 victims buried under his house."],
+["Aileen Wuornos","1989–90","S","Florida","She shot seven men along highways and claimed self-defense. Her story was told in the film Monster. She was executed in 2002."],
+["Gary Ridgway","1982–2001","S","Washington","The Green River Killer targeted vulnerable women. DNA caught him after nearly 20 years, and he confessed to 49 murders."],
+["Edmund Kemper","1964–73","S","Santa Cruz, California","At 15 he killed his grandparents. Years later he killed six students and then his mother, before calling police to confess."],
+["Dennis Nilsen","1978–83","S","London, England","Killed at least 12 young men. He was caught when a plumber found human remains blocking his building’s drain."],
+["Harold Shipman","1975–98","S","Hyde, England","A trusted family doctor who killed an estimated 215 or more patients, mostly elderly women, with lethal drug doses."],
+["Moors Murders","1963–65","S","Manchester, England","Ian Brady and Myra Hindley abducted and killed five children. Their victims were buried on Saddleworth Moor."],
+["Rodney Alcala","1971–79","S","California","The “Dating Game Killer” appeared on the TV show in 1978, in the middle of his killing spree. DNA later tied him to many murders."],
+["Robert Pickton","1990s–2002","S","Vancouver, Canada","A pig farmer linked to the disappearance of dozens of women from the Downtown Eastside. He was convicted of six murders."],
+["Zodiac Killer","1968–69","U","Northern California","He shot couples and mailed coded ciphers to newspapers. Five victims are confirmed, and the killer was never officially identified."],
+["Black Dahlia (Elizabeth Short)","1947","U","Los Angeles, California","Aspiring actress Elizabeth Short was found severed in two in a vacant lot. Hundreds of suspects, no conviction."],
+["JonBenét Ramsey","1996","U","Boulder, Colorado","The 6-year-old pageant girl was found dead in her family’s basement hours after a ransom note appeared. Still unsolved."],
+["Elisa Lam","2013","U","Los Angeles, California","A tourist vanished, and weeks later guests complained of the water at the Cecil Hotel. Her body was in the rooftop tank."],
+["Natalee Holloway","2005","U","Aruba","A teen on a graduation trip vanished after leaving a bar with Joran van der Sloot. Her body has never been found."],
+["Gabby Petito","2021","H","Utah and Wyoming","A vlogger on a van trip vanished and was found dead in Wyoming. Her fiancé Brian Laundrie fled and was later found dead."],
+["Michael Peterson","2001","H","Durham, North Carolina","He called 911 after finding his wife Kathleen at the foot of the stairs, covered in blood. Prosecutors said she was beaten."],
+["Amanda Knox / Meredith Kercher","2007","H","Perugia, Italy","British student Meredith Kercher was killed in her flat. Knox was convicted, then acquitted; Rudy Guede was convicted."],
+["Casey Anthony","2008","H","Orlando, Florida","Two-year-old Caylee was reported missing 31 days late. Her mother Casey was acquitted of murder in a headline-making trial."],
+["Menendez Brothers","1989","F","Beverly Hills, California","Lyle and Erik shot their parents with shotguns. They said it followed years of abuse; prosecutors said it was greed."],
+["Susan Smith","1994","F","Union, South Carolina","She claimed a stranger took her two sons in a carjacking. Nine days later she admitted she rolled the car into a lake."],
+["Andrea Yates","2001","F","Houston, Texas","Suffering severe postpartum psychosis, she drowned her five children. She was later found not guilty by reason of insanity."],
+["Diane Downs","1983","F","Springfield, Oregon","She shot her three children and claimed a stranger did it. One daughter survived and testified against her."],
+["Jeremy Bamber","1985","F","Essex, England","Five family members were shot at a farmhouse. It was first blamed on his sister, but Bamber was convicted."],
+["Lizzie Borden","1892","F","Fall River, Massachusetts","Her father and stepmother were axed to death. She was acquitted, and the case became a legend."],
+["Lori Vallow & Chad Daybell","2019","F","Rexburg, Idaho","Her children JJ and Tylee vanished. They were found buried on Daybell’s property; doomsday beliefs fueled the case."],
+["Jeffrey MacDonald","1970","F","Fort Bragg, North Carolina","An army doctor’s pregnant wife and two daughters were killed. He blamed drugged-out intruders but was convicted in 1979."],
+["Jodi Arias","2008","B","Mesa, Arizona","She killed her ex Travis Alexander with a knife and a gun. She claimed self-defense, but jurors convicted her."],
+["Pamela Smart","1990","B","Derry, New Hampshire","A school staffer seduced a 15-year-old student and persuaded him to kill her husband. The case inspired a film."],
+["Betty Broderick","1989","B","San Diego, California","After a bitter divorce, she shot her ex-husband Dan and his new wife Linda in their bed."],
+["Dan Markel","2014","B","Tallahassee, Florida","A law professor was shot in his garage during a bitter divorce. Prosecutors said hitmen were hired; convictions followed."],
+["Gypsy Rose Blanchard","2015","B","Springfield, Missouri","After years of her mother faking her illnesses, Gypsy’s boyfriend killed her mother. Gypsy was released in 2023."],
+["Michelle Carter","2014","P","Plainville, Massachusetts","She texted her boyfriend Conrad Roy to take his life, and was convicted of involuntary manslaughter."],
+["Charles Manson","1969","P","Los Angeles, California","Manson’s cult followers killed Sharon Tate and others over two nights. He himself was convicted of conspiracy to murder."],
+["Jonestown","1978","P","Guyana","Cult leader Jim Jones led more than 900 followers to a mass murder-suicide."],
+["Slender Man Stabbing","2014","P","Waukesha, Wisconsin","Two 12-year-old girls stabbed a friend 19 times to please a fictional character. She survived."],
+["Mary Bell","1968","P","Newcastle, England","At age 10, she killed two small boys, aged 3 and 4, in a case that shocked Britain."]
+];
+let cat="all";
+const chips=document.getElementById("chips"),grid=document.getElementById("grid"),q=document.getElementById("q"),cnt=document.getElementById("count");
+const mk=(k,l)=>{const b=document.createElement("button");b.className="chip"+(k===cat?" on":"");b.textContent=l;b.onclick=()=>{cat=k;draw()};b.dataset.k=k;chips.appendChild(b)};
+const L=k=>CATS[k]||k;
+function buildChips(){chips.innerHTML="";mk("all","All");mk("hot","🔥 Trending");[...new Set(D.map(c=>c[2]))].forEach(k=>mk(k,L(k)))}
+buildChips();
+function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+function draw(){
+ [...chips.children].forEach(b=>b.classList.toggle("on",b.dataset.k===cat));
+ const t=q.value.toLowerCase().trim();
+ const r=D.filter(c=>(cat==="all"||(cat==="hot"?c[5]>=60:c[2]===cat))&&(!t||c.join(" ").toLowerCase().includes(t))).sort((a,b)=>(b[5]||0)-(a[5]||0));
+ cnt.textContent=r.length+" of "+D.length+" cases";
+ grid.innerHTML=r.length?r.map(c=>`<article class="glass card"><h2>${esc(c[0])}</h2><div class="meta"><span class="tag">${esc(L(c[2]))}</span>${c[5]>=60?'<span class="hot">🔥 Trending</span>':''}<span class="yr">${esc(c[1])}</span></div><div class="loc">📍 ${esc(c[3])}</div><p>${esc(c[4])}</p>${/^https:\/\//.test(c[6]||'')?`<a class="src" href="${encodeURI(c[6])}" target="_blank" rel="noopener">Source ↗</a>`:''}</article>`).join(""):'<div class="none">No cases match.</div>';
+}
+q.oninput=draw;draw();
+fetch("data/cases.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(!j.cases||!j.cases.length)return;D.length=0;j.cases.forEach(c=>D.push([c.name,c.year,c.category,c.place,c.summary,c.trend||0,c.source||""]));buildChips();draw();document.getElementById("upd").textContent=j.updated?"Updated "+j.updated:""}).catch(()=>{});
+</script>
+</body>
+</html>
